@@ -32,7 +32,7 @@ Um **launcher inteligente** que transforma scripts Python em ferramentas web. O 
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/python-tools-hub.git
+git clone https://github.com/nicolasalobo/python-tools-hub.git
 cd python-tools-hub
 
 # Instale as dependências
@@ -141,7 +141,7 @@ O sistema usa `importlib` para carregar os scripts como módulos Python, permiti
 
 ## 📄 Licença
 
-MIT © [Seu Nome](https://github.com/seu-usuario)
+MIT © [Nicolas Lobo](https://github.com/nicolasalobo)
 
 ---
 
